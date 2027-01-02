@@ -1,0 +1,5 @@
+{
+  "name": "session-control",
+  "version": "0.2.0",
+  "description": "Lets Claude compact its own conversation, change its own reasoning effort, and read how full its context window is."
+}

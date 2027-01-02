@@ -10,4 +10,6 @@ The workshop itself is [`claude-codex-workshop-standalone.html`](claude-codex-wo
 
 **Paper explainer skill:** [`skills/paper-explainer/`](skills/paper-explainer/) turns a research paper into a self-contained HTML page you can learn from. It is the same copy I use myself (kept up to date); its README says how to install it and make it yours.
 
+**Session control mod:** [`mods/session-control/`](mods/session-control/) lets Claude compact its own conversation and change its own reasoning effort. Install it in a Claude Code terminal with `/plugin install session-control --marketplace HaykTarkhanyan/claude-setup`. It is the same copy I use myself.
+
 Other contents: `hooks/` ready-to-use hook scripts, `skills/` example skills, `CLAUDE.md` a real global instructions file (the starter for setup step 2), `telegram/` the MCP server behind the Telegram demo, `non_essential/` the script that made the verse beat, `archive/` superseded material.

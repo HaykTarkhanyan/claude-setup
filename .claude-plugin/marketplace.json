@@ -1,0 +1,13 @@
+{
+  "name": "claude-setup",
+  "owner": {
+    "name": "HaykTarkhanyan"
+  },
+  "plugins": [
+    {
+      "name": "session-control",
+      "source": "./mods/session-control",
+      "description": "Lets Claude compact its own conversation, change its own reasoning effort, and read how full its context window is."
+    }
+  ]
+}
